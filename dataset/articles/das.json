@@ -1,0 +1,1466 @@
+[
+  {
+    "article": "das",
+    "noun": "Auge",
+    "plural": "Augen",
+    "meaning": "Eye"
+  },
+  {
+    "article": "das",
+    "noun": "Jahr",
+    "plural": "Jahre",
+    "meaning": "Year"
+  },
+  {
+    "article": "das",
+    "noun": "Zimmer",
+    "plural": "Zimmer",
+    "meaning": "Room"
+  },
+  {
+    "article": "das",
+    "noun": "Gesicht",
+    "plural": "Gesichter",
+    "meaning": "Face"
+  },
+  {
+    "article": "das",
+    "noun": "Haus",
+    "plural": "Häuser",
+    "meaning": "House"
+  },
+  {
+    "article": "das",
+    "noun": "Leben",
+    "plural": "Leben",
+    "meaning": "Life"
+  },
+  {
+    "article": "das",
+    "noun": "Mädchen",
+    "plural": "Mädchen",
+    "meaning": "Girl"
+  },
+  {
+    "article": "das",
+    "noun": "Auto",
+    "plural": "Autos",
+    "meaning": "Car"
+  },
+  {
+    "article": "das",
+    "noun": "Kind",
+    "plural": "Kinder",
+    "meaning": "Child"
+  },
+  {
+    "article": "das",
+    "noun": "Wort",
+    "plural": "Wörter",
+    "meaning": "Word"
+  },
+  {
+    "article": "das",
+    "noun": "Haar",
+    "plural": "Haare",
+    "meaning": "Hair"
+  },
+  {
+    "article": "das",
+    "noun": "Wasser",
+    "plural": null,
+    "meaning": "Water"
+  },
+  {
+    "article": "das",
+    "noun": "Fenster",
+    "plural": "Fenster",
+    "meaning": "Window"
+  },
+  {
+    "article": "das",
+    "noun": "Licht",
+    "plural": "Lichter",
+    "meaning": "Light"
+  },
+  {
+    "article": "das",
+    "noun": "Bett",
+    "plural": "Betten",
+    "meaning": "Bed"
+  },
+  {
+    "article": "das",
+    "noun": "Ende",
+    "plural": "Enden",
+    "meaning": "End"
+  },
+  {
+    "article": "das",
+    "noun": "Kind",
+    "plural": "Kinder",
+    "meaning": "Kind"
+  },
+  {
+    "article": "das",
+    "noun": "Buch",
+    "plural": "Bücher",
+    "meaning": "Book"
+  },
+  {
+    "article": "das",
+    "noun": "Kind",
+    "plural": "Kinder",
+    "meaning": "Kid"
+  },
+  {
+    "article": "das",
+    "noun": "Glas",
+    "plural": "Gläser",
+    "meaning": "Glass"
+  },
+  {
+    "article": "das",
+    "noun": "Herz",
+    "plural": "Herzen",
+    "meaning": "Heart"
+  },
+  {
+    "article": "das",
+    "noun": "Geld",
+    "plural": null,
+    "meaning": "Money"
+  },
+  {
+    "article": "das",
+    "noun": "Telefon",
+    "plural": "Telefone",
+    "meaning": "Phone"
+  },
+  {
+    "article": "das",
+    "noun": "Bein",
+    "plural": "Beine",
+    "meaning": "Leg"
+  },
+  {
+    "article": "das",
+    "noun": "Büro",
+    "plural": "Büros",
+    "meaning": "Office"
+  },
+  {
+    "article": "das",
+    "noun": "Baby",
+    "plural": "Babys",
+    "meaning": "Baby"
+  },
+  {
+    "article": "das",
+    "noun": "Zuhause",
+    "plural": "Zuhause",
+    "meaning": "Home"
+  },
+  {
+    "article": "das",
+    "noun": "Grundstück",
+    "plural": "Grundstrücke",
+    "meaning": "Lot"
+  },
+  {
+    "article": "das",
+    "noun": "Papier",
+    "plural": "Papiere",
+    "meaning": "Paper"
+  },
+  {
+    "article": "das",
+    "noun": "Lächeln",
+    "plural": "Lächeln",
+    "meaning": "Smile"
+  },
+  {
+    "article": "das",
+    "noun": "Feuer",
+    "plural": "Feuer",
+    "meaning": "Fire"
+  },
+  {
+    "article": "das",
+    "noun": "Blut",
+    "plural": null,
+    "meaning": "Blood"
+  },
+  {
+    "article": "das",
+    "noun": "Gebäude",
+    "plural": "Gebäude",
+    "meaning": "Building"
+  },
+  {
+    "article": "das",
+    "noun": "Problem",
+    "plural": "Probleme",
+    "meaning": "Problem"
+  },
+  {
+    "article": "das",
+    "noun": "Paar",
+    "plural": "Paare",
+    "meaning": "Couple"
+  },
+  {
+    "article": "das",
+    "noun": "Geschäft",
+    "plural": "Geschäfte",
+    "meaning": "Business"
+  },
+  {
+    "article": "das",
+    "noun": "Recht",
+    "plural": null,
+    "meaning": "Right"
+  },
+  {
+    "article": "das",
+    "noun": "Stück",
+    "plural": "Stücke",
+    "meaning": "Piece"
+  },
+  {
+    "article": "das",
+    "noun": "Bild",
+    "plural": "Bilder",
+    "meaning": "Picture"
+  },
+  {
+    "article": "das",
+    "noun": "Ohr",
+    "plural": "Ohren",
+    "meaning": "Ear"
+  },
+  {
+    "article": "das",
+    "noun": "Schiff",
+    "plural": "Schiffe",
+    "meaning": "Ship"
+  },
+  {
+    "article": "das",
+    "noun": "Essen",
+    "plural": null,
+    "meaning": "Food"
+  },
+  {
+    "article": "das",
+    "noun": "Pferd",
+    "plural": "Pferde",
+    "meaning": "Horse"
+  },
+  {
+    "article": "das",
+    "noun": "Feld",
+    "plural": "Felder",
+    "meaning": "Field"
+  },
+  {
+    "article": "das",
+    "noun": "Spiel",
+    "plural": "Spiele",
+    "meaning": "Game"
+  },
+  {
+    "article": "das",
+    "noun": "Schild",
+    "plural": "Schilder",
+    "meaning": "Sign"
+  },
+  {
+    "article": "das",
+    "noun": "Abendessen",
+    "plural": "Abendessen",
+    "meaning": "Dinner"
+  },
+  {
+    "article": "das",
+    "noun": "Alter",
+    "plural": null,
+    "meaning": "Age"
+  },
+  {
+    "article": "das",
+    "noun": "Knie",
+    "plural": "Knie",
+    "meaning": "Knee"
+  },
+  {
+    "article": "das",
+    "noun": "Holz",
+    "plural": null,
+    "meaning": "Wood"
+  },
+  {
+    "article": "das",
+    "noun": "Hemd",
+    "plural": "Hemden",
+    "meaning": "Shirt"
+  },
+  {
+    "article": "das",
+    "noun": "Land",
+    "plural": "Länder",
+    "meaning": "Country"
+  },
+  {
+    "article": "das",
+    "noun": "Land",
+    "plural": "Länder",
+    "meaning": "Land"
+  },
+  {
+    "article": "das",
+    "noun": "Schlafzimmer",
+    "plural": "Schlafzimmer",
+    "meaning": "Bedroom"
+  },
+  {
+    "article": "das",
+    "noun": "Meer",
+    "plural": "Meere",
+    "meaning": "Sea"
+  },
+  {
+    "article": "das",
+    "noun": "Tier",
+    "plural": "Tiere",
+    "meaning": "Animal"
+  },
+  {
+    "article": "das",
+    "noun": "Zentrum",
+    "plural": "Zentren",
+    "meaning": "Center"
+  },
+  {
+    "article": "das",
+    "noun": "Gefühl",
+    "plural": "Gefühle",
+    "meaning": "Feeling"
+  },
+  {
+    "article": "das",
+    "noun": "Geschäft",
+    "plural": "Geschäfte",
+    "meaning": "Store"
+  },
+  {
+    "article": "das",
+    "noun": "Wohnzimmer",
+    "plural": "Wohnzimmer",
+    "meaning": "Living"
+  },
+  {
+    "article": "das",
+    "noun": "Unternehmen",
+    "plural": "Unternehmen",
+    "meaning": "Company"
+  },
+  {
+    "article": "das",
+    "noun": "Zeug",
+    "plural": null,
+    "meaning": "Stuff"
+  },
+  {
+    "article": "das",
+    "noun": "Krankenhaus",
+    "plural": "Krankenhäuser",
+    "meaning": "Hospital"
+  },
+  {
+    "article": "das",
+    "noun": "Kleid",
+    "plural": "Kleider",
+    "meaning": "Dress"
+  },
+  {
+    "article": "das",
+    "noun": "Bild",
+    "plural": "Bilder",
+    "meaning": "Image"
+  },
+  {
+    "article": "das",
+    "noun": "Gebiet",
+    "plural": "Gebiete",
+    "meaning": "Area"
+  },
+  {
+    "article": "das",
+    "noun": "Eis",
+    "plural": "Eis",
+    "meaning": "Ice"
+  },
+  {
+    "article": "das",
+    "noun": "Loch",
+    "plural": "Löcher",
+    "meaning": "Hole"
+  },
+  {
+    "article": "das",
+    "noun": "Gespräch",
+    "plural": "Gespräche",
+    "meaning": "Conversation"
+  },
+  {
+    "article": "das",
+    "noun": "Boot",
+    "plural": "Boote",
+    "meaning": "Boat"
+  },
+  {
+    "article": "das",
+    "noun": "System",
+    "plural": "Systeme",
+    "meaning": "System"
+  },
+  {
+    "article": "das",
+    "noun": "Bit",
+    "plural": "Bits",
+    "meaning": "Bit"
+  },
+  {
+    "article": "das",
+    "noun": "Getränk",
+    "plural": "Getränke",
+    "meaning": "Drink"
+  },
+  {
+    "article": "das",
+    "noun": "Hotel",
+    "plural": "Hotels",
+    "meaning": "Hotel"
+  },
+  {
+    "article": "das",
+    "noun": "Gold",
+    "plural": null,
+    "meaning": "Gold"
+  },
+  {
+    "article": "das",
+    "noun": "Badezimmer",
+    "plural": "Badezimmer",
+    "meaning": "Bathroom"
+  },
+  {
+    "article": "das",
+    "noun": "Metall",
+    "plural": "Metalle",
+    "meaning": "Metal"
+  },
+  {
+    "article": "das",
+    "noun": "Lied",
+    "plural": "Lieder",
+    "meaning": "Song"
+  },
+  {
+    "article": "das",
+    "noun": "Radio",
+    "plural": "Radios",
+    "meaning": "Radio"
+  },
+  {
+    "article": "das",
+    "noun": "College",
+    "plural": "Colleges",
+    "meaning": "College"
+  },
+  {
+    "article": "das",
+    "noun": "Geschäft",
+    "plural": "Geschäfte",
+    "meaning": "Shop"
+  },
+  {
+    "article": "das",
+    "noun": "Bier",
+    "plural": "Biere",
+    "meaning": "Beer"
+  },
+  {
+    "article": "das",
+    "noun": "Geräusch",
+    "plural": "Geräusche",
+    "meaning": "Noise"
+  },
+  {
+    "article": "das",
+    "noun": "Paar",
+    "plural": "Paare",
+    "meaning": "Pair"
+  },
+  {
+    "article": "das",
+    "noun": "Gras",
+    "plural": "Gräser",
+    "meaning": "Grass"
+  },
+  {
+    "article": "das",
+    "noun": "Gehirn",
+    "plural": "Gehirne",
+    "meaning": "Brain"
+  },
+  {
+    "article": "das",
+    "noun": "Messer",
+    "plural": "Messer",
+    "meaning": "Knife"
+  },
+  {
+    "article": "das",
+    "noun": "Zeichen",
+    "plural": "Zeichen",
+    "meaning": "Mark"
+  },
+  {
+    "article": "das",
+    "noun": "Dorf",
+    "plural": "Dörfer",
+    "meaning": "Village"
+  },
+  {
+    "article": "das",
+    "noun": "Gesetz",
+    "plural": "Gesetze",
+    "meaning": "Law"
+  },
+  {
+    "article": "das",
+    "noun": "Team",
+    "plural": "Teams",
+    "meaning": "Team"
+  },
+  {
+    "article": "das",
+    "noun": "Maximum",
+    "plural": "Maxima",
+    "meaning": "Maximum"
+  },
+  {
+    "article": "das",
+    "noun": "Mittagessen",
+    "plural": "Mittagessen",
+    "meaning": "Lunch"
+  },
+  {
+    "article": "das",
+    "noun": "Lebewesen",
+    "plural": "Lebewesen",
+    "meaning": "Creature"
+  },
+  {
+    "article": "das",
+    "noun": "Blatt",
+    "plural": "Blätter",
+    "meaning": "Leaf"
+  },
+  {
+    "article": "das",
+    "noun": "Tor",
+    "plural": "Tore",
+    "meaning": "Gate"
+  },
+  {
+    "article": "das",
+    "noun": "Plastik",
+    "plural": null,
+    "meaning": "Plastic"
+  },
+  {
+    "article": "das",
+    "noun": "Rad",
+    "plural": "Räder",
+    "meaning": "Wheel"
+  },
+  {
+    "article": "das",
+    "noun": "Silber",
+    "plural": null,
+    "meaning": "Silver"
+  },
+  {
+    "article": "das",
+    "noun": "Dach",
+    "plural": "Dächer",
+    "meaning": "Roof"
+  },
+  {
+    "article": "das",
+    "noun": "Gewicht",
+    "plural": "Gewichte",
+    "meaning": "Weight"
+  },
+  {
+    "article": "das",
+    "noun": "Blatt",
+    "plural": "Blätter",
+    "meaning": "Sheet"
+  },
+  {
+    "article": "das",
+    "noun": "Mitglied",
+    "plural": "Mitglieder",
+    "meaning": "Member"
+  },
+  {
+    "article": "das",
+    "noun": "Bedürfnis",
+    "plural": "Bedürfnisse",
+    "meaning": "Need"
+  },
+  {
+    "article": "das",
+    "noun": "Interesse",
+    "plural": null,
+    "meaning": "Interest"
+  },
+  {
+    "article": "das",
+    "noun": "Gespräch",
+    "plural": "Gespräche",
+    "meaning": "Talk"
+  },
+  {
+    "article": "das",
+    "noun": "Flugzeug",
+    "plural": "Flugzeuge",
+    "meaning": "Plane"
+  },
+  {
+    "article": "das",
+    "noun": "Foto",
+    "plural": "Fotos",
+    "meaning": "Photo"
+  },
+  {
+    "article": "das",
+    "noun": "Treffen",
+    "plural": "Treffen",
+    "meaning": "Meeting"
+  },
+  {
+    "article": "das",
+    "noun": "Ereignis",
+    "plural": "Ereignisse",
+    "meaning": "Event"
+  },
+  {
+    "article": "das",
+    "noun": "Geschenk",
+    "plural": "Geschenke",
+    "meaning": "Gift"
+  },
+  {
+    "article": "das",
+    "noun": "Restaurant",
+    "plural": "Restaurants",
+    "meaning": "Restaurant"
+  },
+  {
+    "article": "das",
+    "noun": "Leder",
+    "plural": null,
+    "meaning": "Leather"
+  },
+  {
+    "article": "das",
+    "noun": "Gericht",
+    "plural": "Gerichte",
+    "meaning": "Court"
+  },
+  {
+    "article": "das",
+    "noun": "Ei",
+    "plural": "Eier",
+    "meaning": "Egg"
+  },
+  {
+    "article": "das",
+    "noun": "Kinn",
+    "plural": "Kinne",
+    "meaning": "Chin"
+  },
+  {
+    "article": "das",
+    "noun": "Vergnügen",
+    "plural": "Vergnügen",
+    "meaning": "Pleasure"
+  },
+  {
+    "article": "das",
+    "noun": "Detail",
+    "plural": "Details",
+    "meaning": "Detail"
+  },
+  {
+    "article": "das",
+    "noun": "Geschäft",
+    "plural": "Geschäfte",
+    "meaning": "Deal"
+  },
+  {
+    "article": "das",
+    "noun": "Fleisch",
+    "plural": null,
+    "meaning": "Flesh"
+  },
+  {
+    "article": "das",
+    "noun": "Lager",
+    "plural": "Lager",
+    "meaning": "Camp"
+  },
+  {
+    "article": "das",
+    "noun": "Foto",
+    "plural": "Fotos",
+    "meaning": "Photograph"
+  },
+  {
+    "article": "das",
+    "noun": "Geheimnis",
+    "plural": "Geheimnisse",
+    "meaning": "Secret"
+  },
+  {
+    "article": "das",
+    "noun": "Volk",
+    "plural": null,
+    "meaning": "Folk"
+  },
+  {
+    "article": "das",
+    "noun": "Level",
+    "plural": "Level",
+    "meaning": "Level"
+  },
+  {
+    "article": "das",
+    "noun": "Datum",
+    "plural": "Daten",
+    "meaning": "Date"
+  },
+  {
+    "article": "das",
+    "noun": "Fach",
+    "plural": "Fächer",
+    "meaning": "Subject"
+  },
+  {
+    "article": "das",
+    "noun": "Fernsehen",
+    "plural": "Fernseher",
+    "meaning": "Television"
+  },
+  {
+    "article": "das",
+    "noun": "Magazin",
+    "plural": "Magazine",
+    "meaning": "Magazine"
+  },
+  {
+    "article": "das",
+    "noun": "Deck",
+    "plural": "Decks",
+    "meaning": "Deck"
+  },
+  {
+    "article": "das",
+    "noun": "Geist",
+    "plural": "Geister",
+    "meaning": "Ghost"
+  },
+  {
+    "article": "das",
+    "noun": "Parken",
+    "plural": null,
+    "meaning": "Parking"
+  },
+  {
+    "article": "das",
+    "noun": "Frühstück",
+    "plural": "Frühstücken",
+    "meaning": "Breakfast"
+  },
+  {
+    "article": "das",
+    "noun": "Glück",
+    "plural": null,
+    "meaning": "Luck"
+  },
+  {
+    "article": "das",
+    "noun": "Gas",
+    "plural": null,
+    "meaning": "Gas"
+  },
+  {
+    "article": "das",
+    "noun": "Jahrhundert",
+    "plural": "Jahrhunderte",
+    "meaning": "Century"
+  },
+  {
+    "article": "das",
+    "noun": "Lachen",
+    "plural": null,
+    "meaning": "Laughter"
+  },
+  {
+    "article": "das",
+    "noun": "Wetter",
+    "plural": null,
+    "meaning": "Weather"
+  },
+  {
+    "article": "das",
+    "noun": "Huhn",
+    "plural": "Hühner",
+    "meaning": "Chicken"
+  },
+  {
+    "article": "das",
+    "noun": "Studium",
+    "plural": "Studien",
+    "meaning": "Study"
+  },
+  {
+    "article": "das",
+    "noun": "Band",
+    "plural": "Bänder",
+    "meaning": "Tape"
+  },
+  {
+    "article": "das",
+    "noun": "Handgelenk",
+    "plural": "Handgelenke",
+    "meaning": "Wrist"
+  },
+  {
+    "article": "das",
+    "noun": "Grün",
+    "plural": null,
+    "meaning": "Green"
+  },
+  {
+    "article": "das",
+    "noun": "Viertel",
+    "plural": "Viertel",
+    "meaning": "Quarter"
+  },
+  {
+    "article": "das",
+    "noun": "Seil",
+    "plural": "Seile",
+    "meaning": "Rope"
+  },
+  {
+    "article": "das",
+    "noun": "Gemälde",
+    "plural": "Gemälde",
+    "meaning": "Painting"
+  },
+  {
+    "article": "das",
+    "noun": "Medikament",
+    "plural": "Medikamente",
+    "meaning": "Drug"
+  },
+  {
+    "article": "das",
+    "noun": "Pack",
+    "plural": "Packs",
+    "meaning": "Pack"
+  },
+  {
+    "article": "das",
+    "noun": "Eisen",
+    "plural": "Eisen",
+    "meaning": "Iron"
+  },
+  {
+    "article": "das",
+    "noun": "Fleisch",
+    "plural": null,
+    "meaning": "Meat"
+  },
+  {
+    "article": "das",
+    "noun": "Quadrat",
+    "plural": "Quadrate",
+    "meaning": "Square"
+  },
+  {
+    "article": "das",
+    "noun": "Englisch",
+    "plural": null,
+    "meaning": "English"
+  },
+  {
+    "article": "das",
+    "noun": "Rennen",
+    "plural": "Rennen",
+    "meaning": "Race"
+  },
+  {
+    "article": "das",
+    "noun": "Schwert",
+    "plural": "Schwerter",
+    "meaning": "Sword"
+  },
+  {
+    "article": "das",
+    "noun": "Brot",
+    "plural": null,
+    "meaning": "Bread"
+  },
+  {
+    "article": "das",
+    "noun": "Öl",
+    "plural": null,
+    "meaning": "Oil"
+  },
+  {
+    "article": "das",
+    "noun": "Projekt",
+    "plural": "Projekte",
+    "meaning": "Project"
+  },
+  {
+    "article": "das",
+    "noun": "Verlangen",
+    "plural": null,
+    "meaning": "Desire"
+  },
+  {
+    "article": "das",
+    "noun": "Grinsen",
+    "plural": null,
+    "meaning": "Grin"
+  },
+  {
+    "article": "das",
+    "noun": "Wissen",
+    "plural": null,
+    "meaning": "Knowledge"
+  },
+  {
+    "article": "das",
+    "noun": "Tal",
+    "plural": "Täler",
+    "meaning": "Valley"
+  },
+  {
+    "article": "das",
+    "noun": "Kabel",
+    "plural": "Kabel",
+    "meaning": "Wire"
+  },
+  {
+    "article": "das",
+    "noun": "Halten",
+    "plural": "Halten",
+    "meaning": "Hold"
+  },
+  {
+    "article": "das",
+    "noun": "Objekt",
+    "plural": "Objekte",
+    "meaning": "Object"
+  },
+  {
+    "article": "das",
+    "noun": "Gericht",
+    "plural": "Gerichte",
+    "meaning": "Dish"
+  },
+  {
+    "article": "das",
+    "noun": "Verbrechen",
+    "plural": "Verbrechen",
+    "meaning": "Crime"
+  },
+  {
+    "article": "das",
+    "noun": "Weiß",
+    "plural": null,
+    "meaning": "White"
+  },
+  {
+    "article": "das",
+    "noun": "Lachen",
+    "plural": null,
+    "meaning": "Laugh"
+  },
+  {
+    "article": "das",
+    "noun": "Weinen",
+    "plural": "Weinen",
+    "meaning": "Cry"
+  },
+  {
+    "article": "das",
+    "noun": "Programm",
+    "plural": "Programme",
+    "meaning": "Program"
+  },
+  {
+    "article": "das",
+    "noun": "Regal",
+    "plural": "Regale",
+    "meaning": "Shelf"
+  },
+  {
+    "article": "das",
+    "noun": "Wesen",
+    "plural": "Wesen",
+    "meaning": "Being"
+  },
+  {
+    "article": "das",
+    "noun": "Muster",
+    "plural": "Muster",
+    "meaning": "Pattern"
+  },
+  {
+    "article": "das",
+    "noun": "Kissen",
+    "plural": "Kissen",
+    "meaning": "Pillow"
+  },
+  {
+    "article": "das",
+    "noun": "Denken",
+    "plural": null,
+    "meaning": "Thinking"
+  },
+  {
+    "article": "das",
+    "noun": "Gebet",
+    "plural": "Gebete",
+    "meaning": "Prayer"
+  },
+  {
+    "article": "das",
+    "noun": "Handtuch",
+    "plural": "Handtücher",
+    "meaning": "Towel"
+  },
+  {
+    "article": "das",
+    "noun": "Publikum",
+    "plural": null,
+    "meaning": "Audience"
+  },
+  {
+    "article": "das",
+    "noun": "Telefon",
+    "plural": "Telefone",
+    "meaning": "Telephone"
+  },
+  {
+    "article": "das",
+    "noun": "Waschbecken",
+    "plural": "Waschbeken",
+    "meaning": "Sink"
+  },
+  {
+    "article": "das",
+    "noun": "Ergebnis",
+    "plural": "Ergebnisse",
+    "meaning": "Result"
+  },
+  {
+    "article": "das",
+    "noun": "Gedicht",
+    "plural": "Gedichte",
+    "meaning": "Poem"
+  },
+  {
+    "article": "das",
+    "noun": "Schloss",
+    "plural": "Schlösser",
+    "meaning": "Lock"
+  },
+  {
+    "article": "das",
+    "noun": "Wunder",
+    "plural": "Wunder",
+    "meaning": "Wonder"
+  },
+  {
+    "article": "das",
+    "noun": "Sonnenlicht",
+    "plural": null,
+    "meaning": "Sunlight"
+  },
+  {
+    "article": "das",
+    "noun": "Personal",
+    "plural": null,
+    "meaning": "Staff"
+  },
+  {
+    "article": "das",
+    "noun": "Opfer",
+    "plural": "Opfer",
+    "meaning": "Victim"
+  },
+  {
+    "article": "das",
+    "noun": "Lesen",
+    "plural": null,
+    "meaning": "Reading"
+  },
+  {
+    "article": "das",
+    "noun": "Gefängnis",
+    "plural": "Gefängnisse",
+    "meaning": "Prison"
+  },
+  {
+    "article": "das",
+    "noun": "Merkmal",
+    "plural": "Merkmale",
+    "meaning": "Feature"
+  },
+  {
+    "article": "das",
+    "noun": "Alien",
+    "plural": "Aliens",
+    "meaning": "Alien"
+  },
+  {
+    "article": "das",
+    "noun": "Durcheinander",
+    "plural": null,
+    "meaning": "Mess"
+  },
+  {
+    "article": "das",
+    "noun": "Märchen",
+    "plural": "Märchen",
+    "meaning": "Tale"
+  },
+  {
+    "article": "das",
+    "noun": "Taxi",
+    "plural": "Taxis",
+    "meaning": "Cab"
+  },
+  {
+    "article": "das",
+    "noun": "Geschenk",
+    "plural": "Geschenke",
+    "meaning": "Present"
+  },
+  {
+    "article": "das",
+    "noun": "Theater",
+    "plural": "Theater",
+    "meaning": "Theater"
+  },
+  {
+    "article": "das",
+    "noun": "Exemplar",
+    "plural": "Exemplare",
+    "meaning": "Copy"
+  },
+  {
+    "article": "das",
+    "noun": "Labor",
+    "plural": "Labore",
+    "meaning": "Lab"
+  },
+  {
+    "article": "das",
+    "noun": "Patch",
+    "plural": "Patches",
+    "meaning": "Patch"
+  },
+  {
+    "article": "das",
+    "noun": "Gewehr",
+    "plural": "Gewehre",
+    "meaning": "Rifle"
+  },
+  {
+    "article": "das",
+    "noun": "Monster",
+    "plural": "Monster",
+    "meaning": "Monster"
+  },
+  {
+    "article": "das",
+    "noun": "Fahrzeug",
+    "plural": "Fahrzeuge",
+    "meaning": "Vehicle"
+  },
+  {
+    "article": "das",
+    "noun": "Grab",
+    "plural": "Gräber",
+    "meaning": "Grave"
+  },
+  {
+    "article": "das",
+    "noun": "Esszimmer",
+    "plural": null,
+    "meaning": "Dining"
+  },
+  {
+    "article": "das",
+    "noun": "Zwilling",
+    "plural": "Zwillinge",
+    "meaning": "Twin"
+  },
+  {
+    "article": "das",
+    "noun": "Pfund",
+    "plural": "Pfunde",
+    "meaning": "Pound"
+  },
+  {
+    "article": "das",
+    "noun": "Tablett",
+    "plural": "Tabletts",
+    "meaning": "Tray"
+  },
+  {
+    "article": "das",
+    "noun": "Material",
+    "plural": "Materialien",
+    "meaning": "Material"
+  },
+  {
+    "article": "das",
+    "noun": "Universum",
+    "plural": "Universen",
+    "meaning": "Universe"
+  },
+  {
+    "article": "das",
+    "noun": "Nicken",
+    "plural": null,
+    "meaning": "Nod"
+  },
+  {
+    "article": "das",
+    "noun": "Video",
+    "plural": "Videos",
+    "meaning": "Video"
+  },
+  {
+    "article": "das",
+    "noun": "Sofa",
+    "plural": "Sofas",
+    "meaning": "Sofa"
+  },
+  {
+    "article": "das",
+    "noun": "Modell",
+    "plural": "Modelle",
+    "meaning": "Model"
+  },
+  {
+    "article": "das",
+    "noun": "Tier",
+    "plural": "Tiere",
+    "meaning": "Beast"
+  },
+  {
+    "article": "das",
+    "noun": "Möbel",
+    "plural": "Möbel",
+    "meaning": "Furniture"
+  },
+  {
+    "article": "das",
+    "noun": "Eigentum",
+    "plural": null,
+    "meaning": "Property"
+  },
+  {
+    "article": "das",
+    "noun": "Geheimnis",
+    "plural": "Geheimnisse",
+    "meaning": "Mystery"
+  },
+  {
+    "article": "das",
+    "noun": "Aussehen",
+    "plural": null,
+    "meaning": "Appearance"
+  },
+  {
+    "article": "das",
+    "noun": "Selbst",
+    "plural": null,
+    "meaning": "Self"
+  },
+  {
+    "article": "das",
+    "noun": "Versprechen",
+    "plural": "Versprechen",
+    "meaning": "Promise"
+  },
+  {
+    "article": "das",
+    "noun": "Zelt",
+    "plural": "Zelte",
+    "meaning": "Tent"
+  },
+  {
+    "article": "das",
+    "noun": "Bargeld",
+    "plural": null,
+    "meaning": "Cash"
+  },
+  {
+    "article": "das",
+    "noun": "T-Shirt",
+    "plural": "T-Shirts",
+    "meaning": "T-Shirt"
+  },
+  {
+    "article": "das",
+    "noun": "Signal",
+    "plural": "Signale",
+    "meaning": "Signal"
+  },
+  {
+    "article": "das",
+    "noun": "Flüstern",
+    "plural": "Flüster",
+    "meaning": "Whisper"
+  },
+  {
+    "article": "das",
+    "noun": "Konto",
+    "plural": "Konten",
+    "meaning": "Account"
+  },
+  {
+    "article": "das",
+    "noun": "Glied",
+    "plural": "Glieder",
+    "meaning": "Limb"
+  },
+  {
+    "article": "das",
+    "noun": "Horn",
+    "plural": "Hörner",
+    "meaning": "Horn"
+  },
+  {
+    "article": "das",
+    "noun": "Sandwich",
+    "plural": "Sandwiches",
+    "meaning": "Sandwich"
+  },
+  {
+    "article": "das",
+    "noun": "Stipendium",
+    "plural": "Stipendien",
+    "meaning": "Grant"
+  },
+  {
+    "article": "das",
+    "noun": "Kreuz",
+    "plural": "Kreuze",
+    "meaning": "Cross"
+  },
+  {
+    "article": "das",
+    "noun": "Werkzeug",
+    "plural": "Werkzeuge",
+    "meaning": "Tool"
+  },
+  {
+    "article": "das",
+    "noun": "Argument",
+    "plural": "Argumente",
+    "meaning": "Argument"
+  },
+  {
+    "article": "das",
+    "noun": "Jahrzehnt",
+    "plural": "Jahrzehnte",
+    "meaning": "Decade"
+  },
+  {
+    "article": "das",
+    "noun": "Getriebe",
+    "plural": "Getriebe",
+    "meaning": "Gear"
+  },
+  {
+    "article": "das",
+    "noun": "Atmen",
+    "plural": null,
+    "meaning": "Breathing"
+  },
+  {
+    "article": "das",
+    "noun": "Spiel",
+    "plural": "Spiele",
+    "meaning": "Match"
+  },
+  {
+    "article": "das",
+    "noun": "Schloss",
+    "plural": "Schlösser",
+    "meaning": "Castle"
+  },
+  {
+    "article": "das",
+    "noun": "Salz",
+    "plural": null,
+    "meaning": "Salt"
+  },
+  {
+    "article": "das",
+    "noun": "Fahrrad",
+    "plural": "Fahrräder",
+    "meaning": "Bike"
+  },
+  {
+    "article": "das",
+    "noun": "Schicksal",
+    "plural": null,
+    "meaning": "Fate"
+  },
+  {
+    "article": "das",
+    "noun": "Schwein",
+    "plural": "Schweine",
+    "meaning": "Pig"
+  },
+  {
+    "article": "das",
+    "noun": "Kaninchen",
+    "plural": "Kaninchen",
+    "meaning": "Rabbit"
+  },
+  {
+    "article": "das",
+    "noun": "Kapitel",
+    "plural": "Kapitel",
+    "meaning": "Chapter"
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "verb": "fangen",
+    "prefix": "an",
+    "separable": true,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to start / begin",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "fängt an",
+      "praeteritum": "fing an",
+      "partizip2": "angefangen"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "start with something",
+        "example": "Wann fangen wir mit der Arbeit an?"
+      }
+    ]
+  },
+  {
+    "verb": "beginnen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to begin",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "beginnt",
+      "praeteritum": "begann",
+      "partizip2": "begonnen"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "begin with something",
+        "example": "Der Kurs beginnt mit einer Wiederholung."
+      }
+    ]
+  },
+  {
+    "verb": "bitten",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to ask / request",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "bittet",
+      "praeteritum": "bat",
+      "partizip2": "gebeten"
+    },
+    "prepositions": [
+      {
+        "preposition": "um",
+        "case": "Akkusativ",
+        "meaning": "ask somebody for something",
+        "example": "Ich bitte dich um Hilfe."
+      }
+    ]
+  },
+  {
+    "verb": "denken",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to think",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "denkt",
+      "praeteritum": "dachte",
+      "partizip2": "gedacht"
+    },
+    "prepositions": [
+      {
+        "preposition": "an",
+        "case": "Akkusativ",
+        "meaning": "think of somebody / something",
+        "example": "Denkst du oft an deine Kindheit?"
+      },
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "have an opinion about something",
+        "example": "Was denkst du über diesen Plan?"
+      }
+    ]
+  },
+  {
+    "verb": "laden",
+    "prefix": "ein",
+    "separable": true,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to invite",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "lädt ein",
+      "praeteritum": "lud ein",
+      "partizip2": "eingeladen"
+    },
+    "prepositions": [
+      {
+        "preposition": "zu",
+        "case": "Dativ",
+        "meaning": "invite somebody to something",
+        "example": "Sie lädt uns zu ihrer Party ein."
+      }
+    ]
+  },
+  {
+    "verb": "entscheiden",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to decide",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "entscheidet",
+      "praeteritum": "entschied",
+      "partizip2": "entschieden"
+    },
+    "prepositions": [
+      {
+        "preposition": "für",
+        "case": "Akkusativ",
+        "meaning": "decide in favor of something",
+        "example": "Wir haben uns für das blaue Auto entschieden."
+      },
+      {
+        "preposition": "gegen",
+        "case": "Akkusativ",
+        "meaning": "decide against something",
+        "example": "Er hat sich gegen das Angebot entschieden."
+      }
+    ]
+  },
+  {
+    "verb": "fahren",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to drive / go by vehicle",
+    "forms": {
+      "regular": false,
+      "auxiliary": "sein",
+      "present3rd": "fährt",
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "prepositions": [
+      {
+        "preposition": "nach",
+        "case": "Dativ",
+        "meaning": "go to a city, country, or direction",
+        "example": "Wir fahren nach Berlin."
+      },
+      {
+        "preposition": "zu",
+        "case": "Dativ",
+        "meaning": "go to a person or specific place",
+        "example": "Ich fahre zu meiner Freundin."
+      }
+    ]
+  },
+  {
+    "verb": "helfen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to help",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "hilft",
+      "praeteritum": "half",
+      "partizip2": "geholfen"
+    },
+    "prepositions": [
+      {
+        "preposition": "bei",
+        "case": "Dativ",
+        "meaning": "help somebody with something",
+        "example": "Kannst du mir bei den Hausaufgaben helfen?"
+      }
+    ]
+  },
+  {
+    "verb": "denken",
+    "prefix": "nach",
+    "separable": true,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to reflect / think deeply",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "denkt nach",
+      "praeteritum": "dachte nach",
+      "partizip2": "nachgedacht"
+    },
+    "prepositions": [
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "think deeply about something",
+        "example": "Ich muss über dein Angebot nachdenken."
+      }
+    ]
+  },
+  {
+    "verb": "sprechen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to speak / talk",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "spricht",
+      "praeteritum": "sprach",
+      "partizip2": "gesprochen"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "speak with somebody",
+        "example": "Ich spreche mit dem Chef."
+      },
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "speak about something",
+        "example": "Wir sprechen über das Projekt."
+      },
+      {
+        "preposition": "von",
+        "case": "Dativ",
+        "meaning": "speak of somebody / something",
+        "example": "Er spricht oft von dir."
+      }
+    ]
+  },
+  {
+    "verb": "nehmen",
+    "prefix": "teil",
+    "separable": true,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to participate",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "nimmt teil",
+      "praeteritum": "nahm teil",
+      "partizip2": "teilgenommen"
+    },
+    "prepositions": [
+      {
+        "preposition": "an",
+        "case": "Dativ",
+        "meaning": "participate in something",
+        "example": "Nimmst du an der Konferenz teil?"
+      }
+    ]
+  },
+  {
+    "verb": "treffen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to meet up",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "trifft",
+      "praeteritum": "traf",
+      "partizip2": "getroffen"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "meet with somebody",
+        "example": "Ich treffe mich heute mit Anna."
+      }
+    ]
+  },
+  {
+    "verb": "verlassen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to rely",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "verlässt",
+      "praeteritum": "verließ",
+      "partizip2": "verlassen"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "rely on somebody / something",
+        "example": "Du kannst dich auf mich verlassen."
+      }
+    ]
+  },
+  {
+    "verb": "verstehen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to get along",
+    "forms": {
+      "regular": false,
+      "auxiliary": "haben",
+      "present3rd": "versteht",
+      "praeteritum": "verstand",
+      "partizip2": "verstanden"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "get along with somebody",
+        "example": "Ich verstehe mich gut mit meinen Nachbarn."
+      }
+    ]
+  }
+]

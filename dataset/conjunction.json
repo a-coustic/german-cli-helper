@@ -1,0 +1,359 @@
+[
+  {
+    "conjunction": "aber",
+    "comma": true,
+    "coordination": 0,
+    "meaning": "but",
+    "example": "Ich bin müde, aber ich gehe ins Kino."
+  },
+  {
+    "conjunction": "denn",
+    "comma": true,
+    "coordination": 0,
+    "meaning": "because / for",
+    "example": "Er bleibt hier, denn er ist krank."
+  },
+  {
+    "conjunction": "sondern",
+    "comma": true,
+    "coordination": 0,
+    "meaning": "but rather / instead",
+    "example": "Das ist kein Auto, sondern ein Fahrrad."
+  },
+  {
+    "conjunction": "und",
+    "comma": false,
+    "coordination": 0,
+    "meaning": "and",
+    "example": "Sie liest und er kocht."
+  },
+  {
+    "conjunction": "oder",
+    "comma": false,
+    "coordination": 0,
+    "meaning": "or",
+    "example": "Kommst du mit oder bleibst du hier?"
+  },
+  {
+    "conjunction": "beziehungsweise",
+    "comma": false,
+    "coordination": 0,
+    "meaning": "or rather / respectively",
+    "example": "Er kommt morgen beziehungsweise übermorgen."
+  },
+  {
+    "conjunction": "doch",
+    "comma": true,
+    "coordination": 0,
+    "meaning": "but / yet / however",
+    "example": "Es ist spät, doch ich bin nicht müde."
+  },
+  {
+    "conjunction": "allein",
+    "comma": true,
+    "coordination": 0,
+    "meaning": "yet / only / except that",
+    "example": "Er wollte helfen, allein ihm fehlte die Zeit."
+  },
+  {
+    "conjunction": "deshalb",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "therefore / so / that's why",
+    "example": "Es regnet, deshalb bleibe ich zu Hause."
+  },
+  {
+    "conjunction": "deswegen",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "therefore / for that reason",
+    "example": "Er hat keine Zeit, deswegen kommt er nicht."
+  },
+  {
+    "conjunction": "darum",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "therefore / that's why",
+    "example": "Ich habe Kopfschmerzen, darum gehe ich schlafen."
+  },
+  {
+    "conjunction": "daher",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "hence / therefore",
+    "example": "Der Zug hat Verspätung, daher warten wir."
+  },
+  {
+    "conjunction": "folglich",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "consequently / as a result",
+    "example": "Er war krank, folglich konnte er nicht kommen."
+  },
+  {
+    "conjunction": "trotzdem",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "nevertheless / despite that",
+    "example": "Es ist kalt, trotzdem gehen wir spazieren."
+  },
+  {
+    "conjunction": "dennoch",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "nevertheless / nonetheless / yet",
+    "example": "Er hat wenig Zeit, dennoch hilft er mir."
+  },
+  {
+    "conjunction": "jedoch",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "however / though",
+    "example": "Das stimmt, jedoch gibt es ein Problem."
+  },
+  {
+    "conjunction": "allerdings",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "admittedly / though / however",
+    "example": "Der Preis ist hoch, allerdings stimmt die Qualität."
+  },
+  {
+    "conjunction": "dagegen",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "on the other hand / whereas",
+    "example": "Er mag Sport, dagegen lese ich gern."
+  },
+  {
+    "conjunction": "hingegen",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "on the other hand / by contrast",
+    "example": "Sie arbeitet im Büro, hingegen studiert er."
+  },
+  {
+    "conjunction": "dann",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "then / next",
+    "example": "Zuerst esse ich, dann lerne ich."
+  },
+  {
+    "conjunction": "danach",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "after that / afterward",
+    "example": "Wir trinken Kaffee, danach fahren wir los."
+  },
+  {
+    "conjunction": "anschließend",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "subsequently / afterward",
+    "example": "Es gibt einen Vortrag, anschließend folgt eine Diskussion."
+  },
+  {
+    "conjunction": "zuvor",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "beforehand / previously",
+    "example": "Ich rufe an, zuvor schreibe ich eine E-Mail."
+  },
+  {
+    "conjunction": "inzwischen",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "meanwhile / in the meantime",
+    "example": "Es ist spät, inzwischen ist er weggegangen."
+  },
+  {
+    "conjunction": "außerdem",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "besides / moreover / in addition",
+    "example": "Er ist nett, außerdem ist er hilfsbereit."
+  },
+  {
+    "conjunction": "zudem",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "moreover / furthermore",
+    "example": "Das Hotel ist zentral, zudem ist es günstig."
+  },
+  {
+    "conjunction": "sonst",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "otherwise / or else",
+    "example": "Beeil dich, sonst verpasst du den Bus."
+  },
+  {
+    "conjunction": "andernfalls",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "otherwise / in that case not",
+    "example": "Zahlen Sie rechtzeitig, andernfalls entstehen Kosten."
+  },
+  {
+    "conjunction": "immerhin",
+    "comma": true,
+    "coordination": 1,
+    "meaning": "at least / after all",
+    "example": "Es war schwer, immerhin habe ich es versucht."
+  },
+  {
+    "conjunction": "weil",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "because",
+    "example": "Ich komme nicht, weil ich keine Zeit habe."
+  },
+  {
+    "conjunction": "da",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "since / as / because",
+    "example": "Da es regnet, bleiben wir zu Hause."
+  },
+  {
+    "conjunction": "wenn",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "when / whenever / if",
+    "example": "Ruf mich an, wenn du Zeit hast."
+  },
+  {
+    "conjunction": "als",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "when (single past event)",
+    "example": "Als ich ein Kind war, wohnte ich in Berlin."
+  },
+  {
+    "conjunction": "bevor",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "before",
+    "example": "Wasch dir die Hände, bevor du isst."
+  },
+  {
+    "conjunction": "nachdem",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "after",
+    "example": "Nachdem er gegessen hatte, ging er spazieren."
+  },
+  {
+    "conjunction": "während",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "while / whereas",
+    "example": "Während ich koche, räumt er auf."
+  },
+  {
+    "conjunction": "seit",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "since (time)",
+    "example": "Seitdem er hier wohnt, ist er ruhiger."
+  },
+  {
+    "conjunction": "bis",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "until / till",
+    "example": "Ich warte hier, bis du fertig bist."
+  },
+  {
+    "conjunction": "sobald",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "as soon as",
+    "example": "Ich melde mich, sobald ich angekommen bin."
+  },
+  {
+    "conjunction": "solange",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "as long as",
+    "example": "Du kannst hier bleiben, solange du leise bist."
+  },
+  {
+    "conjunction": "damit",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "so that / in order that",
+    "example": "Ich lerne Deutsch, damit ich dort arbeiten kann."
+  },
+  {
+    "conjunction": "sodass",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "so that / with the result that",
+    "example": "Es hat stark geregnet, sodass die Straße nass war."
+  },
+  {
+    "conjunction": "falls",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "in case / if",
+    "example": "Falls du Hilfe brauchst, sag Bescheid."
+  },
+  {
+    "conjunction": "sofern",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "provided that / as long as",
+    "example": "Wir fahren morgen, sofern das Wetter passt."
+  },
+  {
+    "conjunction": "obwohl",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "although / even though",
+    "example": "Obwohl es regnet, gehen wir raus."
+  },
+  {
+    "conjunction": "indem",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "by (doing) / whereby",
+    "example": "Man lernt eine Sprache, indem man sie spricht."
+  },
+  {
+    "conjunction": "als ob",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "as if / as though",
+    "example": "Er tut so, als ob er nichts wüsste."
+  },
+  {
+    "conjunction": "ohne dass",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "without (doing)",
+    "example": "Er ging weg, ohne dass er sich verabschiedete."
+  },
+  {
+    "conjunction": "anstatt dass",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "instead of (doing)",
+    "example": "Er schaut fern, anstatt dass er lernt."
+  },
+  {
+    "conjunction": "dass",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "that",
+    "example": "Ich weiß, dass du Recht hast."
+  },
+  {
+    "conjunction": "ob",
+    "comma": true,
+    "coordination": "end",
+    "meaning": "whether / if",
+    "example": "Ich weiß nicht, ob er heute kommt."
+  }
+]

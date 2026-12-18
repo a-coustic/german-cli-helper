@@ -1,0 +1,688 @@
+[
+  {
+    "verb": "spielen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to play",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "spielt",
+      "praeteritum": "spielte",
+      "partizip2": "gespielt"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "play with something / somebody",
+        "example": "Das Kind spielt mit dem Hund."
+      },
+      {
+        "preposition": "um",
+        "case": "Akkusativ",
+        "meaning": "play for a prize / win",
+        "example": "Sie spielen um die Meisterschaft."
+      },
+      {
+        "preposition": "gegen",
+        "case": "Akkusativ",
+        "meaning": "play against somebody",
+        "example": "Wir spielen morgen gegen das andere Team."
+      }
+    ]
+  },
+  {
+    "verb": "achten",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to pay attention / respect",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "achtet",
+      "praeteritum": "achtete",
+      "partizip2": "geachtet"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "pay attention to something / somebody",
+        "example": "Ich achte auf die Rechtschreibung."
+      }
+    ]
+  },
+  {
+    "verb": "antworten",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to answer / reply",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "antwortet",
+      "praeteritum": "antwortete",
+      "partizip2": "geantwortet"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "reply to something",
+        "example": "Er antwortet auf die Frage."
+      }
+    ]
+  },
+  {
+    "verb": "ärgern",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to get annoyed / angry",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "ärgert",
+      "praeteritum": "ärgerte",
+      "partizip2": "geärgert"
+    },
+    "prepositions": [
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "get annoyed about something / somebody",
+        "example": "Ich ärgere mich über das schlechte Wetter."
+      }
+    ]
+  },
+  {
+    "verb": "hören",
+    "prefix": "auf",
+    "separable": true,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to stop / quit",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "hört auf",
+      "praeteritum": "hörte auf",
+      "partizip2": "aufgehört"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "stop doing something",
+        "example": "Er hat mit dem Rauchen aufgehört."
+      }
+    ]
+  },
+  {
+    "verb": "passen",
+    "prefix": "auf",
+    "separable": true,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to watch out / look after",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "passt auf",
+      "praeteritum": "passte auf",
+      "partizip2": "aufgepasst"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "look after / keep an eye on somebody / something",
+        "example": "Passt du auf das Gepäck auf?"
+      }
+    ]
+  },
+  {
+    "verb": "beschäftigen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to occupy oneself / deal with",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "beschäftigt",
+      "praeteritum": "beschäftigte",
+      "partizip2": "beschäftigt"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "deal with / study something",
+        "example": "Sie beschäftigt sich mit Kunst."
+      }
+    ]
+  },
+  {
+    "verb": "danken",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to thank",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "dankt",
+      "praeteritum": "dankte",
+      "partizip2": "gedankt"
+    },
+    "prepositions": [
+      {
+        "preposition": "für",
+        "case": "Akkusativ",
+        "meaning": "thank somebody for something",
+        "example": "Ich danke dir für die Hilfe."
+      }
+    ]
+  },
+  {
+    "verb": "entschuldigen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to apologize",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "entschuldigt",
+      "praeteritum": "entschuldigte",
+      "partizip2": "entschuldigt"
+    },
+    "prepositions": [
+      {
+        "preposition": "für",
+        "case": "Akkusativ",
+        "meaning": "apologize for something",
+        "example": "Ich entschuldige mich für die Verspätung."
+      },
+      {
+        "preposition": "bei",
+        "case": "Dativ",
+        "meaning": "apologize to somebody",
+        "example": "Er entschuldigt sich bei seinem Chef."
+      }
+    ]
+  },
+  {
+    "verb": "erinnern",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to remember",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "erinnert",
+      "praeteritum": "erinnerte",
+      "partizip2": "erinnert"
+    },
+    "prepositions": [
+      {
+        "preposition": "an",
+        "case": "Akkusativ",
+        "meaning": "remember somebody / something",
+        "example": "Ich erinnere mich an deinen Namen."
+      }
+    ]
+  },
+  {
+    "verb": "erzählen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to tell / narrate",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "erzählt",
+      "praeteritum": "erzählte",
+      "partizip2": "erzählt"
+    },
+    "prepositions": [
+      {
+        "preposition": "von",
+        "case": "Dativ",
+        "meaning": "tell about something",
+        "example": "Sie erzählt von ihrem Urlaub."
+      },
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "talk extensively about a topic",
+        "example": "Der Autor erzählt über sein neues Buch."
+      }
+    ]
+  },
+  {
+    "verb": "fragen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to ask",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "fragt",
+      "praeteritum": "fragte",
+      "partizip2": "gefragt"
+    },
+    "prepositions": [
+      {
+        "preposition": "nach",
+        "case": "Dativ",
+        "meaning": "ask about something / somebody",
+        "example": "Er fragt nach dem Weg."
+      }
+    ]
+  },
+  {
+    "verb": "freuen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to be happy / look forward to",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "freut",
+      "praeteritum": "freute",
+      "partizip2": "gefreut"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "look forward to something in the future",
+        "example": "Wir freuen uns auf den Urlaub."
+      },
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "be happy about something present / past",
+        "example": "Ich freue mich über das Geschenk."
+      }
+    ]
+  },
+  {
+    "verb": "gewöhnen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to get used to",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "gewöhnt",
+      "praeteritum": "gewöhnte",
+      "partizip2": "gewöhnt"
+    },
+    "prepositions": [
+      {
+        "preposition": "an",
+        "case": "Akkusativ",
+        "meaning": "get used to something / somebody",
+        "example": "Man gewöhnt sich schnell an das Klima."
+      }
+    ]
+  },
+  {
+    "verb": "glauben",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to believe",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "glaubt",
+      "praeteritum": "glaubte",
+      "partizip2": "geglaubt"
+    },
+    "prepositions": [
+      {
+        "preposition": "an",
+        "case": "Akkusativ",
+        "meaning": "believe in something / somebody",
+        "example": "Glaubst du an Wunder?"
+      }
+    ]
+  },
+  {
+    "verb": "hoffen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to hope",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "hofft",
+      "praeteritum": "hoffte",
+      "partizip2": "gehofft"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "hope for something",
+        "example": "Alle hoffen auf eine Lösung."
+      }
+    ]
+  },
+  {
+    "verb": "interessieren",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to be interested",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "interessiert",
+      "praeteritum": "interessierte",
+      "partizip2": "interessiert"
+    },
+    "prepositions": [
+      {
+        "preposition": "für",
+        "case": "Akkusativ",
+        "meaning": "be interested in something / somebody",
+        "example": "Ich interessiere mich für Musik."
+      }
+    ]
+  },
+  {
+    "verb": "konzentrieren",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to concentrate",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "konzentriert",
+      "praeteritum": "konzentrierte",
+      "partizip2": "konzentriert"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "concentrate on something",
+        "example": "Konzentriere dich auf die Aufgabe!"
+      }
+    ]
+  },
+  {
+    "verb": "kümmern",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to take care of",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "kümmert",
+      "praeteritum": "kümmerte",
+      "partizip2": "gekümmert"
+    },
+    "prepositions": [
+      {
+        "preposition": "um",
+        "case": "Akkusativ",
+        "meaning": "take care of somebody / something",
+        "example": "Sie kümmert sich um ihre Großmutter."
+      }
+    ]
+  },
+  {
+    "verb": "lachen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to laugh",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "lacht",
+      "praeteritum": "lachte",
+      "partizip2": "gelacht"
+    },
+    "prepositions": [
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "laugh about something / somebody",
+        "example": "Wir lachen über den Witz."
+      }
+    ]
+  },
+  {
+    "verb": "reden",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to talk",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "redet",
+      "praeteritum": "redete",
+      "partizip2": "geredet"
+    },
+    "prepositions": [
+      {
+        "preposition": "mit",
+        "case": "Dativ",
+        "meaning": "talk with somebody",
+        "example": "Ich möchte mit dir reden."
+      },
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "talk about something",
+        "example": "Wir reden über das Problem."
+      },
+      {
+        "preposition": "von",
+        "case": "Dativ",
+        "meaning": "mention / talk about something / somebody",
+        "example": "Wovon redest du?"
+      }
+    ]
+  },
+  {
+    "verb": "träumen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to dream",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "träumt",
+      "praeteritum": "träumte",
+      "partizip2": "geträumt"
+    },
+    "prepositions": [
+      {
+        "preposition": "von",
+        "case": "Dativ",
+        "meaning": "dream of / about something / somebody",
+        "example": "Wovon träumst du?"
+      }
+    ]
+  },
+  {
+    "verb": "verabschieden",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to say goodbye",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "verabschiedet",
+      "praeteritum": "verabschiedete",
+      "partizip2": "verabschiedet"
+    },
+    "prepositions": [
+      {
+        "preposition": "von",
+        "case": "Dativ",
+        "meaning": "say goodbye to somebody",
+        "example": "Er verabschiedet sich von den Kollegen."
+      }
+    ]
+  },
+  {
+    "verb": "bereiten",
+    "prefix": "vor",
+    "separable": true,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to prepare",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "bereitet vor",
+      "praeteritum": "bereitete vor",
+      "partizip2": "vorbereitet"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "prepare oneself for something",
+        "example": "Sie bereiten sich auf die Prüfung vor."
+      }
+    ]
+  },
+  {
+    "verb": "warnen",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to warn",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "warnt",
+      "praeteritum": "warnte",
+      "partizip2": "gewarnt"
+    },
+    "prepositions": [
+      {
+        "preposition": "vor",
+        "case": "Dativ",
+        "meaning": "warn somebody against / of something",
+        "example": "Die Polizei warnt vor Glatteis."
+      }
+    ]
+  },
+  {
+    "verb": "warten",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to wait",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "wartet",
+      "praeteritum": "wartete",
+      "partizip2": "gewartet"
+    },
+    "prepositions": [
+      {
+        "preposition": "auf",
+        "case": "Akkusativ",
+        "meaning": "wait for somebody / something",
+        "example": "Ich warte auf den Zug."
+      }
+    ]
+  },
+  {
+    "verb": "wundern",
+    "prefix": null,
+    "separable": false,
+    "reflexive": true,
+    "reflexiveCase": "Akkusativ",
+    "meaning": "to be surprised / wonder",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "wundert",
+      "praeteritum": "wunderte",
+      "partizip2": "gewundert"
+    },
+    "prepositions": [
+      {
+        "preposition": "über",
+        "case": "Akkusativ",
+        "meaning": "be surprised at / about something",
+        "example": "Ich wundere mich über deine Reaktion."
+      }
+    ]
+  },
+  {
+    "verb": "zweifeln",
+    "prefix": null,
+    "separable": false,
+    "reflexive": false,
+    "reflexiveCase": null,
+    "meaning": "to doubt",
+    "forms": {
+      "regular": true,
+      "auxiliary": "haben",
+      "present3rd": "zweifelt",
+      "praeteritum": "zweifelte",
+      "partizip2": "gezweifelt"
+    },
+    "prepositions": [
+      {
+        "preposition": "an",
+        "case": "Dativ",
+        "meaning": "doubt something / somebody",
+        "example": "Sie zweifelt an seinem Erfolg."
+      }
+    ]
+  }
+]
